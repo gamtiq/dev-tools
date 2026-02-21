@@ -10,6 +10,7 @@
 * [Documentation in any form - guides, references, practices, recipes](https://github.com/gamtiq/dev-tools/blob/master/doc.md)
 * [Graphics and images processing](https://github.com/gamtiq/dev-tools/blob/master/graphics.md)
 * [Miscellaneous](https://github.com/gamtiq/dev-tools/blob/master/misc.md)
+* [Programming tools](./programming-tool.md)
 * [Security](https://github.com/gamtiq/dev-tools/blob/master/security.md)
 * [Software design](https://github.com/gamtiq/dev-tools/blob/master/design.md)
 * [Tools search](https://github.com/gamtiq/dev-tools/blob/master/search.md)

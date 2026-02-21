@@ -38,7 +38,7 @@
 
 ### Database tools <a name="db-tools"></a> [&#x2191;&nbsp;&#x2191;&nbsp;&#x2191;](#toc)
 * [qStudio](https://www.timestored.com/qstudio/) - a free SQL client and notebook that lets you browse tables, run SQL scripts, and chart and export the results.
-* [SQLiteStudio](https://sqlitestudio.pl/) ([Github repo](https://github.com/pawelsalawa/sqlitestudio)) - a free, open source, multi-platform SQLite database manager.
+* [SQLiteStudio](https://sqlitestudio.pl/) ([GitHub repo](https://github.com/pawelsalawa/sqlitestudio)) - a free, open source, multi-platform SQLite database manager.
 
 ### Data platform <a name="data-platform"></a> [&#x2191;&nbsp;&#x2191;&nbsp;&#x2191;](#toc)
 * [YTsaurus](https://ytsaurus.tech/) - a distributed storage and processing platform for large amounts of data. It includes MapReduce computation model, a distributed file system and a NoSQL key-value storage.
