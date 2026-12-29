@@ -7,6 +7,7 @@
 ### Framework <a name="framework"></a> [&#x2191;&nbsp;&#x2191;&nbsp;&#x2191;](#toc)
 
 * [Kivy](https://kivy.org/) - an open source, cross-platform Python framework for the development of applications that make use of innovative, multi-touch user interfaces. The aim is to allow for quick and easy interaction design and rapid prototyping whilst making your code reusable and deployable.
+* [Tauri](https://tauri.app/) - a framework for building tiny, fast binaries for all major desktop and mobile platforms. Developers can integrate any frontend framework that compiles to HTML, JavaScript, and CSS for building their user experience while leveraging languages such as Rust, Swift, and Kotlin for backend logic when needed.
 
 ### Toolkit <a name="toolkit"></a> [&#x2191;&nbsp;&#x2191;&nbsp;&#x2191;](#toc)
 
